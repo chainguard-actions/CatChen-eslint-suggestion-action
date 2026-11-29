@@ -1,6 +1,11 @@
 {
   "owner": "CatChen",
   "repo": "eslint-suggestion-action",
-  "version": "",
-  "url": "https://github.com/CatChen/eslint-suggestion-action"
+  "version": "v4.1.41",
+  "commit_sha": "08d8ee2449a8a7c14557f7d0638265134f11b09a",
+  "url": "https://github.com/CatChen/eslint-suggestion-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2"
 }
