@@ -23,6 +23,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v4.1.40 | [`v4.1.40`](https://github.com/chainguard-actions/CatChen-eslint-suggestion-action/tree/v4.1.40) | [`30be355`](https://github.com/CatChen/eslint-suggestion-action/commit/30be3558e4cf386d3a1d0a1f888dc97a7fbad8eb) | [`HARDENING.md`](https://github.com/chainguard-actions/CatChen-eslint-suggestion-action/blob/v4.1.40/HARDENING.md) |
 | v4.1.41 | [`v4.1.41`](https://github.com/chainguard-actions/CatChen-eslint-suggestion-action/tree/v4.1.41) | [`08d8ee2`](https://github.com/CatChen/eslint-suggestion-action/commit/08d8ee2449a8a7c14557f7d0638265134f11b09a) | [`HARDENING.md`](https://github.com/chainguard-actions/CatChen-eslint-suggestion-action/blob/v4.1.41/HARDENING.md) |
 | v4.1.42 | [`v4.1.42`](https://github.com/chainguard-actions/CatChen-eslint-suggestion-action/tree/v4.1.42) | [`c520d3e`](https://github.com/CatChen/eslint-suggestion-action/commit/c520d3ee4299b3f13e3a42968739bc0fdbb2a8df) | [`HARDENING.md`](https://github.com/chainguard-actions/CatChen-eslint-suggestion-action/blob/v4.1.42/HARDENING.md) |
+| v4.1.43 | [`v4.1.43`](https://github.com/chainguard-actions/CatChen-eslint-suggestion-action/tree/v4.1.43) | [`4640758`](https://github.com/CatChen/eslint-suggestion-action/commit/4640758b68596c087018ab7ab417c0b494289e76) | [`HARDENING.md`](https://github.com/chainguard-actions/CatChen-eslint-suggestion-action/blob/v4.1.43/HARDENING.md) |
 
 ## Privacy
 
